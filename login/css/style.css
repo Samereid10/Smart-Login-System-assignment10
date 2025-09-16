@@ -1,0 +1,34 @@
+ body {
+      background-color: #0f2a36;
+      color: #00c4ff;
+      animation: fadeIn 1s ease-in;
+    }
+    .card {
+      background-color: #132f3d;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      border-radius: 12px;
+      animation: slideUp 1s ease-in-out;
+    }
+    h3{
+      color: #17A2B8 ;
+      font-size: 40px;
+      font-weight: 500;
+      font-family: "Titillium Web" , sans-serif;
+    }
+    div p{
+      color: white;
+    }
+    .btn-outline-info:hover {
+      transform: scale(1.05);
+      transition: 0.3s;
+      background-color: #00c4ff;
+      color: #0f2a36;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
